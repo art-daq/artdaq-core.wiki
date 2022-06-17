@@ -54,7 +54,7 @@ Valid combinations are *e5:s3*, *e5:s4*, and *e6:s4*. The default is
     release and starting to use *cetbuildtools* v4_01_xx for the first
     time should take a look at the changes that are needed for the newer
     *cetbuildtools* that are listed
-    [here](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10303).
+    [here](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10303).
 
 ## Dependent Package Notes
 

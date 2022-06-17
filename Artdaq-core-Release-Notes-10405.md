@@ -48,7 +48,7 @@ though some of them became available in earlier v1_04_xx releases.
 -   The model for storing package version and build time information in
     the data files has been improved and simplified.
     -   More information can be found
-        [here](https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/wiki/Creating_an_art_module_which_saves_the_build_time_and_version_of_your_package).
+        [here](https://github.com/art-daq/artdaq-demo/wiki/Creating_an_art_module_which_saves_the_build_time_and_version_of_your_package).
 -   An optional timestamp parameter was added to the
     start/stop/pause/resume commands that are sent to the system to
     support the synchronization of all parts of the system (initially
@@ -76,7 +76,7 @@ though some of them became available in earlier v1_04_xx releases.
     release and starting to use *cetbuildtools* v4_01_xx (or later) for
     the first time should take a look at the changes that are needed for
     the newer *cetbuildtools* that are listed
-    [here](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Artdaq_core_Release_Notes_10303).
+    [here](https://github.com/art-daq/artdaq/wiki/Artdaq_core_Release_Notes_10303).
 
 ## Dependent Package Notes
 
